@@ -1,0 +1,32 @@
+{
+  "name": "smart-ecommerce-backend",
+  "version": "1.0.0",
+  "description": "Production-grade REST API for Smart E-Commerce Platform",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "migrate": "node ../database/migrations/001_create_indexes.js && node ../database/migrations/002_create_admin_user.js && node ../database/migrations/003_create_categories.js",
+    "seed": "node ../database/seeds/seed.js",
+    "seed:fresh": "DROP=true node ../database/seeds/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.7.1",
+    "morgan": "^1.10.0",
+    "nodemailer": "^6.9.15",
+    "razorpay": "^2.9.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

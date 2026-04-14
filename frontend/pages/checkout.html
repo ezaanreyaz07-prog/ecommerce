@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCart - Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<header class="navbar"><div class="container nav-wrap"><a class="logo" href="index.html">BlueCart</a><nav class="nav-links"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a class="active" href="checkout.html">Checkout</a></nav><div class="nav-right"><a class="cart-icon" href="cart.html">🛒<span class="cart-count">0</span></a><a class="btn btn-primary" href="login.html">Login</a><button class="hamburger">☰</button></div></div><div class="container mobile-menu"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></div></header>
+<main class="container section two-col checkout-layout">
+<section>
+  <h1>Checkout</h1>
+  <div class="steps"><span class="step active">1. Shipping</span><span class="step complete">2. Payment</span><span class="step">3. Confirm</span></div>
+  <div class="card" style="padding:1rem; margin-bottom:1rem;">
+    <h3>Shipping Details</h3>
+    <div style="display:grid; gap:.8rem; margin-top:.8rem;">
+      <div class="floating-group"><input class="input-field" placeholder=" " /><label>Full Name</label></div>
+      <div class="floating-group"><input class="input-field" placeholder=" " /><label>Email</label></div>
+      <div class="floating-group"><input class="input-field" placeholder=" " /><label>Phone</label></div>
+      <div class="floating-group"><input class="input-field" placeholder=" " /><label>Address</label></div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:.6rem;"><div class="floating-group"><input class="input-field" placeholder=" " /><label>City</label></div><div class="floating-group"><input class="input-field" placeholder=" " /><label>State</label></div></div>
+      <div class="floating-group"><input class="input-field" placeholder=" " /><label>Pincode</label></div>
+    </div>
+  </div>
+
+  <div class="card" style="padding:1rem;">
+    <h3>Payment Method</h3>
+    <div style="display:flex; gap:.6rem; margin-top:.8rem; flex-wrap:wrap;">
+      <button class="btn btn-accent active" data-payment="card">Card</button>
+      <button class="btn btn-primary" data-payment="upi">UPI</button>
+      <button class="btn btn-primary" data-payment="cod">COD</button>
+    </div>
+    <div id="payment-card" class="payment-panel active">
+      <div style="display:grid; gap:.7rem; margin-top:.8rem;"><input class="input-field" placeholder="Card Number 💳"><div style="display:grid; grid-template-columns:1fr 1fr; gap:.6rem;"><input class="input-field" placeholder="Expiry"><input class="input-field" placeholder="CVV"></div></div>
+    </div>
+    <div id="payment-upi" class="payment-panel">
+      <p class="muted" style="margin:.7rem 0;">Scan QR Placeholder</p>
+      <input class="input-field" placeholder="yourname@upi">
+    </div>
+    <div id="payment-cod" class="payment-panel"><p style="margin-top:.7rem;">Pay with cash/card on delivery confirmation.</p></div>
+  </div>
+</section>
+
+<aside class="card summary-box">
+  <h3>Order Summary</h3>
+  <div class="summary-row"><span>Premium Knit Polo</span><span>$78</span></div>
+  <div class="summary-row"><span>Steel Chrono Watch</span><span>$149</span></div>
+  <hr style="border:0;border-top:1px solid var(--color-border); margin:.8rem 0;">
+  <div class="summary-row"><span>Subtotal</span><span>$227</span></div>
+  <div class="summary-row"><span>Shipping</span><span>$12</span></div>
+  <div class="summary-row"><span>Taxes</span><span>$18</span></div>
+  <div class="summary-row"><strong>Total</strong><strong class="total-amount">$257</strong></div>
+  <button class="btn btn-accent" style="width:100%;">Place Order</button>
+</aside>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCart - Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<header class="navbar"><div class="container nav-wrap"><a class="logo" href="index.html">BlueCart</a><nav class="nav-links"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></nav><div class="nav-right"><a class="cart-icon" href="cart.html">🛒<span class="cart-count">0</span></a><a class="btn btn-primary active" href="login.html">Login</a><button class="hamburger">☰</button></div></div><div class="container mobile-menu"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></div></header>
+
+<main class="login-layout">
+  <section class="login-brand">
+    <div style="position:relative; z-index:2;">
+      <h1>BlueCart</h1>
+      <p style="margin-top:1rem; max-width:330px;">Shop smarter with premium products, fast checkout, and a seamless digital experience.</p>
+    </div>
+  </section>
+  <section class="login-panel">
+    <div class="card auth-card">
+      <form id="login-form" class="auth-form active">
+        <h2>Welcome Back</h2>
+        <div style="margin-top:.9rem; display:grid; gap:.7rem;">
+          <input class="input-field" data-validate type="email" placeholder="Email">
+          <input class="input-field" data-validate type="password" placeholder="Password">
+          <a class="muted" href="#">Forgot Password?</a>
+          <button class="btn btn-accent" type="button">Login</button>
+          <p style="text-align:center;">or</p>
+          <button class="btn" style="border:1px solid var(--color-border); background:#fff;" type="button">Continue with Google</button>
+          <p>New here? <a href="#" data-auth-target="register-form" style="color:var(--color-primary);">Create account</a></p>
+        </div>
+      </form>
+
+      <form id="register-form" class="auth-form">
+        <h2>Create Account</h2>
+        <div style="margin-top:.9rem; display:grid; gap:.7rem;">
+          <input class="input-field" data-validate placeholder="Full Name">
+          <input class="input-field" data-validate type="email" placeholder="Email">
+          <input class="input-field" data-validate type="password" placeholder="Password">
+          <input class="input-field" data-validate type="password" placeholder="Confirm Password">
+          <label><input type="checkbox"> I accept terms and privacy policy</label>
+          <button class="btn btn-accent" type="button">Create Account</button>
+          <p>Already registered? <a href="#" data-auth-target="login-form" style="color:var(--color-primary);">Login</a></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>
