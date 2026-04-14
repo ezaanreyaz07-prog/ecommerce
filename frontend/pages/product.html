@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCart - Product</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<header class="navbar"><div class="container nav-wrap"><a class="logo" href="index.html">BlueCart</a><nav class="nav-links"><a href="index.html">Home</a><a class="active" href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></nav><div class="nav-right"><a class="cart-icon" href="cart.html">🛒<span class="cart-count">0</span></a><a class="btn btn-primary" href="login.html">Login</a><button class="hamburger">☰</button></div></div><div class="container mobile-menu"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></div></header>
+
+<main class="container section">
+  <p class="breadcrumb">Home / Shop / Premium Knit Polo</p>
+  <section class="product-layout">
+    <div>
+      <div class="gallery-main"><img id="main-product-image" src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80" alt="Main product"></div>
+      <div class="gallery-thumbs">
+        <button class="active" data-thumb="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=300&q=80" alt="thumb"></button>
+        <button data-thumb="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80" alt="thumb"></button>
+        <button data-thumb="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=300&q=80" alt="thumb"></button>
+        <button data-thumb="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=300&q=80" alt="thumb"></button>
+      </div>
+    </div>
+    <div>
+      <h1>Premium Knit Polo</h1>
+      <p class="price">$78.00</p>
+      <p>★★★★★ <span class="muted">(126 reviews)</span></p>
+      <p class="muted" style="margin:.8rem 0;">A breathable cotton knit polo engineered for all-day comfort and a refined silhouette.</p>
+      <div class="option-group"><strong>Size</strong><div class="option-list"><button class="chip">S</button><button class="chip active">M</button><button class="chip">L</button><button class="chip">XL</button></div></div>
+      <div class="option-group"><strong>Color</strong><div class="option-list"><button class="chip active">Ocean Blue</button><button class="chip">Ivory</button><button class="chip">Slate</button></div></div>
+      <div class="option-group"><strong>Quantity</strong><input class="input-field" type="number" value="1" min="1"></div>
+      <button class="btn btn-accent" data-add-to-cart>Add to Cart</button>
+    </div>
+  </section>
+
+  <section class="tabs">
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="desc">Description</button>
+      <button class="tab-btn" data-tab="spec">Specifications</button>
+      <button class="tab-btn" data-tab="reviews">Reviews</button>
+    </div>
+    <div id="desc" class="tab-panel active"><p>Designed with moisture-wicking yarn and a structured collar for polished comfort.</p></div>
+    <div id="spec" class="tab-panel"><ul><li>100% cotton knit</li><li>Regular fit</li><li>Machine washable</li></ul></div>
+    <div id="reviews" class="tab-panel"><p>“Quality exceeded expectations — soft and premium.” — Mira T.</p></div>
+  </section>
+
+  <section class="section">
+    <h2>Related Products</h2>
+    <div class="related-grid" style="margin-top:1rem;">
+      <article class="card product-card"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=500&q=80" alt=""><h3>City Tee</h3><p class="price">$36</p></article>
+      <article class="card product-card"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=500&q=80" alt=""><h3>Weekend Shorts</h3><p class="price">$49</p></article>
+      <article class="card product-card"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=500&q=80" alt=""><h3>Classic Chinos</h3><p class="price">$68</p></article>
+      <article class="card product-card"><img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=500&q=80" alt=""><h3>Daily Overshirt</h3><p class="price">$89</p></article>
+    </div>
+  </section>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>

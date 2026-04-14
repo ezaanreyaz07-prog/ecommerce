@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCart - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">BlueCart</a>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="product.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+      <div class="nav-right">
+        <a class="cart-icon" href="cart.html">🛒<span class="cart-count">0</span></a>
+        <a class="btn btn-primary" href="login.html">Login</a>
+        <button class="hamburger">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-menu">
+      <a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a href="login.html">Login</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="fade-up" style="animation-delay:.1s">Elevate Your Everyday With Curated Essentials.</h1>
+          <p class="muted fade-up" style="animation-delay:.25s">Discover premium apparel, home goods, and smart lifestyle products crafted for modern living.</p>
+          <a class="btn btn-accent fade-up" style="animation-delay:.4s" href="product.html">Shop Now</a>
+        </div>
+        <div class="hero-visual fade-up" style="animation-delay:.55s">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80" alt="Hero products" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Featured Categories</h2>
+        <div class="category-grid" style="margin-top:1rem;">
+          <article class="card category-card"><h3>👕 Fashion</h3><p class="muted">Timeless daily wear with premium fabrics.</p></article>
+          <article class="card category-card"><h3>⌚ Tech</h3><p class="muted">Smart picks that fit your connected life.</p></article>
+          <article class="card category-card"><h3>🏠 Home</h3><p class="muted">Minimal accessories for elegant spaces.</p></article>
+          <article class="card category-card"><h3>🎒 Travel</h3><p class="muted">Move better with light and durable gear.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Best Sellers</h2>
+        <div class="product-grid" style="margin-top:1rem;">
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Sneaker"><h3>Urban Sprint Sneakers</h3><p class="price">$89</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Watch"><h3>Steel Chrono Watch</h3><p class="price">$149</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80" alt="Bag"><h3>Nordic Sling Bag</h3><p class="price">$64</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" alt="Chair"><h3>Aero Lounge Chair</h3><p class="price">$219</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80" alt="Jacket"><h3>Classic Denim Jacket</h3><p class="price">$94</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1585386959984-a4155224a1f7?auto=format&fit=crop&w=600&q=80" alt="Lamp"><h3>Halo Table Lamp</h3><p class="price">$52</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Headphones"><h3>NoiseFree Headphones</h3><p class="price">$129</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+          <article class="card product-card"><img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=600&q=80" alt="Bottle"><h3>Thermo Bottle Pro</h3><p class="price">$38</p><button class="btn btn-accent" data-add-to-cart>Add to Cart</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container banner">
+        <h3>Spring Drop Live: Save 25% on curated collections — limited time only.</h3>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h3>BlueCart</h3><p class="muted">Made for modern shoppers who value quality and speed.</p></div>
+      <div><h4>Quick Links</h4><p><a href="product.html">Shop</a></p><p><a href="cart.html">Cart</a></p><p><a href="admin.html">Admin</a></p></div>
+      <div><h4>Newsletter</h4><input class="input-field" placeholder="Enter your email" /><button class="btn btn-accent" style="margin-top:.5rem;">Subscribe</button><p style="margin-top:.7rem;">🌐 📷 🐦</p></div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

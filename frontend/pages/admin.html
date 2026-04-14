@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCart - Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<main class="admin-layout">
+  <aside class="admin-sidebar">
+    <h2 class="logo">BlueCart Admin</h2>
+    <p style="margin:.8rem 0;">👤 Admin User</p>
+    <nav class="admin-nav">
+      <a href="#" class="active" data-admin-tab="dashboard">Dashboard</a>
+      <a href="#" data-admin-tab="products">Products</a>
+      <a href="#" data-admin-tab="orders">Orders</a>
+      <a href="#">Customers</a>
+      <a href="#">Analytics</a>
+      <a href="#">Settings</a>
+    </nav>
+  </aside>
+
+  <section class="admin-main">
+    <div id="admin-dashboard" class="admin-tab active">
+      <h1>Dashboard Overview</h1>
+      <div class="stats-grid">
+        <article class="card stat-card"><p>💰 Total Revenue</p><h3>$42,560</h3><small class="muted">+8.5% this week</small></article>
+        <article class="card stat-card"><p>🧾 Orders Today</p><h3>324</h3><small class="muted">+12.2% this week</small></article>
+        <article class="card stat-card"><p>👥 Active Users</p><h3>2,184</h3><small class="muted">+4.7% this week</small></article>
+        <article class="card stat-card"><p>📦 Products</p><h3>486</h3><small class="muted">+3.1% this week</small></article>
+      </div>
+      <div class="chart-grid">
+        <div class="card" style="padding:1rem;"><canvas id="lineChart" height="130"></canvas></div>
+        <div class="card" style="padding:1rem;"><canvas id="doughnutChart" height="130"></canvas></div>
+      </div>
+      <div class="card" style="padding:1rem;">
+        <h3>Recent Orders</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Order ID</th><th>Customer</th><th>Date</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td>#BC1042</td><td>Emma Ross</td><td>2026-04-12</td><td>$129</td><td><span class="badge pending">Pending</span></td><td><button class="btn btn-primary">View</button></td></tr>
+              <tr><td>#BC1039</td><td>James Wu</td><td>2026-04-12</td><td>$224</td><td><span class="badge shipped">Shipped</span></td><td><button class="btn btn-primary">View</button></td></tr>
+              <tr><td>#BC1032</td><td>Sara Lin</td><td>2026-04-11</td><td>$96</td><td><span class="badge delivered">Delivered</span></td><td><button class="btn btn-primary">View</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="admin-products" class="admin-tab">
+      <h1>Products</h1>
+      <div style="display:flex; gap:.6rem; flex-wrap:wrap; margin:1rem 0;"><input class="input-field" style="max-width:280px;" placeholder="Search product"><select style="max-width:180px;"><option>All Categories</option><option>Fashion</option><option>Tech</option></select><button class="btn btn-accent">Add Product</button></div>
+      <div class="card table-wrap" style="padding:1rem;">
+        <table>
+          <thead><tr><th>Image</th><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr><td>👟</td><td>Urban Sprint</td><td>Fashion</td><td>$89</td><td>42</td><td><span class="badge delivered">Active</span></td><td>Edit | Delete</td></tr>
+            <tr><td>⌚</td><td>Steel Chrono</td><td>Tech</td><td>$149</td><td>15</td><td><span class="badge pending">Low Stock</span></td><td>Edit | Delete</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="admin-orders" class="admin-tab">
+      <h1>Orders</h1>
+      <div style="display:flex; gap:.5rem; margin:1rem 0; flex-wrap:wrap;"><span class="badge pending">All</span><span class="badge pending">Pending</span><span class="badge shipped">Shipped</span><span class="badge delivered">Delivered</span><span class="badge cancelled">Cancelled</span></div>
+      <div class="card table-wrap" style="padding:1rem;">
+        <table data-sortable>
+          <thead><tr><th data-sort="0">Order ID ↕</th><th data-sort="1">Customer ↕</th><th data-sort="2">Date ↕</th><th data-sort="3">Amount ↕</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>#BC1101</td><td>Zane Lee</td><td>2026-04-10</td><td>$49</td><td><span class="badge delivered">Delivered</span></td></tr>
+            <tr><td>#BC1107</td><td>Olivia Park</td><td>2026-04-11</td><td>$239</td><td><span class="badge shipped">Shipped</span></td></tr>
+            <tr><td>#BC1111</td><td>Chris Ford</td><td>2026-04-12</td><td>$99</td><td><span class="badge pending">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  const lineCtx = document.getElementById('lineChart');
+  const doughnutCtx = document.getElementById('doughnutChart');
+  if (lineCtx && doughnutCtx) {
+    new Chart(lineCtx, {
+      type: 'line',
+      data: {
+        labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+        datasets: [{ label: 'Revenue', data: [4200, 5100, 4600, 6200, 7800, 6900, 8050], borderColor: '#1A56DB', backgroundColor: 'rgba(26,86,219,.15)', fill: true, tension: .35 }]
+      },
+      options: { plugins: { legend: { display: false } } }
+    });
+    new Chart(doughnutCtx, {
+      type: 'doughnut',
+      data: {
+        labels: ['Pending','Shipped','Delivered','Cancelled'],
+        datasets: [{ data: [22, 18, 45, 5], backgroundColor: ['#f59e0b','#0ea5e9','#22c55e','#ef4444'] }]
+      }
+    });
+  }
+</script>
+</body>
+</html>

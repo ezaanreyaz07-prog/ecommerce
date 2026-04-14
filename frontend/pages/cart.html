@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlueCart - Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<header class="navbar"><div class="container nav-wrap"><a class="logo" href="index.html">BlueCart</a><nav class="nav-links"><a href="index.html">Home</a><a href="product.html">Shop</a><a class="active" href="cart.html">Cart</a><a href="checkout.html">Checkout</a></nav><div class="nav-right"><a class="cart-icon" href="cart.html">🛒<span class="cart-count">0</span></a><a class="btn btn-primary" href="login.html">Login</a><button class="hamburger">☰</button></div></div><div class="container mobile-menu"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></div></header>
+<main class="container section two-col cart-layout">
+  <section>
+    <h1>Your Cart</h1>
+    <article class="card cart-item">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=200&q=80" alt="">
+      <div>
+        <h3>Urban Sprint Sneakers</h3>
+        <p class="muted">Variant: White / 42</p>
+        <p>$89.00</p>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem; margin-top:.7rem;">
+          <div class="qty-stepper"><button>-</button><span>1</span><button>+</button></div>
+          <button class="remove-btn">Remove</button>
+          <strong>$89.00</strong>
+        </div>
+      </div>
+    </article>
+    <article class="card cart-item">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=200&q=80" alt="">
+      <div>
+        <h3>Steel Chrono Watch</h3><p class="muted">Variant: Silver</p><p>$149.00</p>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem; margin-top:.7rem;"><div class="qty-stepper"><button>-</button><span>1</span><button>+</button></div><button class="remove-btn">Remove</button><strong>$149.00</strong></div>
+      </div>
+    </article>
+    <div class="card empty-state" style="margin-top:1rem;"><p style="font-size:2rem;">🛍️</p><h3>Need more items?</h3><p class="muted">Your perfect picks are waiting.</p><a href="product.html" class="btn btn-primary" style="margin-top:.6rem;">Shop Now</a></div>
+  </section>
+
+  <aside class="card summary-box">
+    <h3>Order Summary</h3>
+    <div class="summary-row"><span>Subtotal</span><span>$238.00</span></div>
+    <div class="summary-row"><span>Shipping</span><span>$12.00</span></div>
+    <div class="summary-row"><span>Taxes</span><span>$19.00</span></div>
+    <div style="display:flex; gap:.5rem; margin:1rem 0;"><input class="input-field" placeholder="Promo code"><button class="btn btn-primary">Apply</button></div>
+    <hr style="border:0;border-top:1px solid var(--color-border); margin:.7rem 0;">
+    <div class="summary-row"><strong>Total</strong><strong class="total-amount">$269.00</strong></div>
+    <a class="btn btn-accent" href="checkout.html" style="width:100%; margin-top:.8rem;">Proceed to Checkout</a>
+  </aside>
+</main>
+<script src="../js/main.js"></script>
+</body>
+</html>
